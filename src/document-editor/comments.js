@@ -1,7 +1,7 @@
 this.default = function () {
 
     //Documenteditor control rendering starts
-    var hostUrl = 'http://localhost:62529/api/documenteditor/';
+    var hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     var mentionData = [
         { "Name": "Selma Rose", "Eimg": "3", "EmailId": "selma@mycompany.com" },
         { "Name": "Russo Kay", "Eimg": "8", "EmailId": "russo@mycompany.com" },

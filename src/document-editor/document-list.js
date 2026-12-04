@@ -20,7 +20,7 @@ this.default = function () {
         'Author': 'Scott Allen',
     }];
 
-    var hostUrl = 'http://localhost:62529/api/documenteditor/';
+    var hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     var container = new ej.documenteditor.DocumentEditorContainer({ height:"100%", serviceUrl: hostUrl, zIndex : 3000, documentEditorSettings:{ showRuler: true}});
     ej.documenteditor.DocumentEditorContainer.Inject(ej.documenteditor.Toolbar);
     container.appendTo('#container');

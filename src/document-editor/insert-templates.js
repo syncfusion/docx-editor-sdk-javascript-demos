@@ -1,7 +1,7 @@
 /*jshint esversion: 6 */
 this.default = function () {
 
-    var hostUrl = 'http://localhost:62529/api/documenteditor/';
+    var hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     var container = null;
     var viewContainer = null;
 

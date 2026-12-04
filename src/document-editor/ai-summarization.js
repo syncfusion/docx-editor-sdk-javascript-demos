@@ -8,7 +8,7 @@ this.default = function () {
         enableToolbar: true,
         height: '100%',
         width: '100%',
-        serviceUrl: 'http://localhost:62529/api/documenteditor/'
+        serviceUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/'
     });
 
     container.created = function () {

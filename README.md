@@ -12,7 +12,7 @@ JavaScript sample demos showcasing the Syncfusion Document Editor SDK.
 
 ```bash
 npm install
-npx serve
+gulp serve
 ```
 
 2. Open http://localhost:3000 in your browser to view the demos.

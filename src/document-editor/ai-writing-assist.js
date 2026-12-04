@@ -11,7 +11,7 @@ this.default = function () {
     var container = new ej.documenteditor.DocumentEditorContainer({
         enableToolbar: true,
         height: '99%',
-        serviceUrl: 'http://localhost:62529/api/documenteditor/',
+        serviceUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
         toolbarItems: [
             'New', 'Open', 'Separator', toolItem, 'Separator', 'Undo', 'Redo', 'Separator', 'Image', 'Table',
             'Hyperlink', 'Bookmark', 'TableOfContents', 'Separator', 'Header', 'Footer', 'PageSetup', 'PageNumber',

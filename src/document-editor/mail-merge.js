@@ -3,7 +3,7 @@ this.default = function () {
     //Documenteditor control rendering starts
     var waitingPopUp;
     var inActiveDiv;
-    var hostUrl = 'http://localhost:62529/api/documenteditor/';
+    var hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     var container = new ej.documenteditor.DocumentEditorContainer({ serviceUrl:hostUrl,enableToolbar: true, height: '100%',documentEditorSettings: { showRuler: true },
     toolbarItems: [
            'New', 'Open', 'Separator', 'Undo',
@@ -242,7 +242,7 @@ this.default = function () {
                 waitingPopUp = document.getElementById('waiting-popup');
                 inActiveDiv = document.getElementById('popup-overlay');
                 showHideWaitingIndicator(true);
-                var baseUrl = 'http://localhost:62529/api/documenteditor/MailMerge';
+                var baseUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/MailMerge';
                 var httpRequest = new XMLHttpRequest();
                 httpRequest.open('POST', baseUrl, true);
                 httpRequest.setRequestHeader('Content-Type', 'application/json;charset=UTF-8');

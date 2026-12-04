@@ -1,7 +1,7 @@
 this.default = function () {
 
     //Documenteditor control rendering starts
-    var hostUrl = 'http://localhost:62529/api/documenteditor/';
+    var hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     var container = new ej.documenteditor.DocumentEditorContainer({toolbarMode: 'Ribbon', serviceUrl:hostUrl,height:'100%',documentEditorSettings: { showRuler: true },
         fileMenuItems: [
             'New',

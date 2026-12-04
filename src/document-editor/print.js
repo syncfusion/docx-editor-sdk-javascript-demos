@@ -17,7 +17,7 @@ this.default = function () {
 
     var documentEditor = new ej.documenteditor.DocumentEditor({ serviceUrl:hostUrl,enablePrint: true, height: '100%',documentEditorSettings: { showRuler: true } });
     ej.documenteditor.DocumentEditor.Inject(ej.documenteditor.Print);
-    var hostUrl = 'http://localhost:62529/api/documenteditor/';
+    var hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     documentEditor.appendTo('#container');
 
     documentEditor.pageOutline = '#E0E0E0';
@@ -58,7 +58,6 @@ this.default = function () {
     wireEventsInStatusbar();
     document.getElementById('uploadfileButton').addEventListener('change', onFileChange);
     document.getElementById('uploadfileButton').setAttribute('accept', '.doc,.docx,.rtf,.txt,.sfdt');
-    document.getElementById('uploadfileButton').setAttribute('aria-label', 'Upload Document');
     documentEditor.resize();
 
     documentEditor.viewChange = function (e) {
@@ -120,7 +119,7 @@ this.default = function () {
     }
 
     function loadFile(path) {
-        var baseUrl = 'http://localhost:62529/api/documenteditor/import';
+        var baseUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/import';
         var httpRequest = new XMLHttpRequest();
         httpRequest.open('POST', baseUrl, true);
         var waitingPopUp = document.getElementById('waiting-popup');
